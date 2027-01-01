@@ -1,0 +1,76 @@
+{
+  "seed": 42,
+  "img_size": 224,
+  "total": 17736,
+  "train_count": 12415,
+  "val_count": 2660,
+  "test_count": 2661,
+  "train_ratio": 0.7,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "augmentation_train": [
+    "RandomHorizontalFlip(p=0.5)",
+    "RandomVerticalFlip(p=0.5)",
+    "RandomRotation(degrees=180)"
+  ],
+  "train_class_counts": [
+    757,
+    1297,
+    1851,
+    1419,
+    234,
+    1430,
+    1280,
+    1840,
+    996,
+    1311
+  ],
+  "val_class_counts": [
+    162,
+    278,
+    397,
+    304,
+    50,
+    306,
+    274,
+    394,
+    214,
+    281
+  ],
+  "test_class_counts": [
+    162,
+    278,
+    397,
+    304,
+    50,
+    307,
+    275,
+    394,
+    213,
+    281
+  ],
+  "class_weights_normalized": [
+    1.1586,
+    0.6762,
+    0.4738,
+    0.6181,
+    3.7483,
+    0.6134,
+    0.6852,
+    0.4767,
+    0.8806,
+    0.669
+  ]
+}

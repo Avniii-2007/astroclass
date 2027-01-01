@@ -1,0 +1,181 @@
+{
+  "h5_path": "data/Galaxy10_DECals.h5",
+  "file_size_mb": 2608.55,
+  "keys": [
+    "ans",
+    "dec",
+    "images",
+    "pxscale",
+    "ra",
+    "redshift"
+  ],
+  "file_attrs": {},
+  "datasets": {
+    "ans": {
+      "shape": [
+        17736
+      ],
+      "dtype": "uint8",
+      "attrs": {},
+      "missing_or_nan": 0,
+      "min": 0.0,
+      "max": 9.0,
+      "mean": 4.645128552097429,
+      "std": 2.8275742011557083
+    },
+    "dec": {
+      "shape": [
+        17736
+      ],
+      "dtype": "float64",
+      "attrs": {},
+      "missing_or_nan": 0,
+      "min": -19.05389984073398,
+      "max": 69.76712799072266,
+      "mean": 24.19191849871288,
+      "std": 19.75826107430295
+    },
+    "images": {
+      "shape": [
+        17736,
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "attrs": {},
+      "sample_pixel_min": 0,
+      "sample_pixel_max": 255,
+      "sample_pixel_mean_rgb": [
+        41.11,
+        40.27,
+        40.04
+      ],
+      "sample_pixel_std_rgb": [
+        29.54,
+        27.63,
+        27.84
+      ]
+    },
+    "pxscale": {
+      "shape": [
+        17736
+      ],
+      "dtype": "float64",
+      "attrs": {},
+      "missing_or_nan": 0,
+      "min": 0.262,
+      "max": 0.524,
+      "mean": 0.27411321605773564,
+      "std": 0.05501756632081578
+    },
+    "ra": {
+      "shape": [
+        17736
+      ],
+      "dtype": "float64",
+      "attrs": {},
+      "missing_or_nan": 0,
+      "min": 0.0072686503074837,
+      "max": 359.95124914658606,
+      "mean": 189.56298935200255,
+      "std": 60.377841156185156
+    },
+    "redshift": {
+      "shape": [
+        17736
+      ],
+      "dtype": "float64",
+      "attrs": {},
+      "missing_or_nan": 92,
+      "min": -0.0001244358,
+      "max": 1.441647,
+      "mean": 0.07750321706732068,
+      "std": 0.04469131978755938
+    }
+  },
+  "total_images": 17736,
+  "imbalance_ratio_max_min": 7.92,
+  "class_distribution": [
+    {
+      "class_id": 0,
+      "name": "Disturbed Galaxies",
+      "short_name": "Disturbed",
+      "hubble_type": "Pec / Irr (disturbed)",
+      "count": 1081,
+      "percentage": 6.09
+    },
+    {
+      "class_id": 1,
+      "name": "Merging Galaxies",
+      "short_name": "Merging",
+      "hubble_type": "Pec (merger)",
+      "count": 1853,
+      "percentage": 10.45
+    },
+    {
+      "class_id": 2,
+      "name": "Round Smooth Galaxies",
+      "short_name": "Round Smooth",
+      "hubble_type": "E0 \u2013 E2",
+      "count": 2645,
+      "percentage": 14.91
+    },
+    {
+      "class_id": 3,
+      "name": "In-between Round Smooth Galaxies",
+      "short_name": "In-between Smooth",
+      "hubble_type": "E3 \u2013 E5",
+      "count": 2027,
+      "percentage": 11.43
+    },
+    {
+      "class_id": 4,
+      "name": "Cigar Shaped Smooth Galaxies",
+      "short_name": "Cigar Smooth",
+      "hubble_type": "E6 \u2013 E7 / S0",
+      "count": 334,
+      "percentage": 1.88
+    },
+    {
+      "class_id": 5,
+      "name": "Barred Spiral Galaxies",
+      "short_name": "Barred Spiral",
+      "hubble_type": "SBa \u2013 SBc",
+      "count": 2043,
+      "percentage": 11.52
+    },
+    {
+      "class_id": 6,
+      "name": "Unbarred Tight Spiral Galaxies",
+      "short_name": "Tight Spiral",
+      "hubble_type": "Sa \u2013 Sb",
+      "count": 1829,
+      "percentage": 10.31
+    },
+    {
+      "class_id": 7,
+      "name": "Unbarred Loose Spiral Galaxies",
+      "short_name": "Loose Spiral",
+      "hubble_type": "Sc \u2013 Sd",
+      "count": 2628,
+      "percentage": 14.82
+    },
+    {
+      "class_id": 8,
+      "name": "Edge-on Galaxies without Bulge",
+      "short_name": "Edge-on (No Bulge)",
+      "hubble_type": "Sd / Sc (edge-on)",
+      "count": 1423,
+      "percentage": 8.02
+    },
+    {
+      "class_id": 9,
+      "name": "Edge-on Galaxies with Bulge",
+      "short_name": "Edge-on (Bulge)",
+      "hubble_type": "S0 \u2013 Sb (edge-on)",
+      "count": 1873,
+      "percentage": 10.56
+    }
+  ]
+}

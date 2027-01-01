@@ -1,0 +1,390 @@
+{
+  "model_name": "cnn",
+  "display_name": "Basic CNN (From Scratch)",
+  "best_epoch": 10,
+  "test_samples": 2661,
+  "accuracy": 0.5517,
+  "top3_accuracy": 0.8512,
+  "macro_precision": 0.5569,
+  "macro_recall": 0.5107,
+  "macro_f1": 0.514,
+  "weighted_precision": 0.5529,
+  "weighted_recall": 0.5517,
+  "weighted_f1": 0.5387,
+  "per_class": [
+    {
+      "class_id": 0,
+      "name": "Disturbed Galaxies",
+      "short_name": "Disturbed",
+      "support": 162,
+      "precision": 0.4819,
+      "recall": 0.2469,
+      "f1": 0.3265,
+      "most_confused_with_id": 7,
+      "most_confused_with_name": "Loose Spiral",
+      "most_confused_count": 37
+    },
+    {
+      "class_id": 1,
+      "name": "Merging Galaxies",
+      "short_name": "Merging",
+      "support": 278,
+      "precision": 0.4097,
+      "recall": 0.4245,
+      "f1": 0.417,
+      "most_confused_with_id": 9,
+      "most_confused_with_name": "Edge-on (Bulge)",
+      "most_confused_count": 50
+    },
+    {
+      "class_id": 2,
+      "name": "Round Smooth Galaxies",
+      "short_name": "Round Smooth",
+      "support": 397,
+      "precision": 0.5358,
+      "recall": 0.7909,
+      "f1": 0.6389,
+      "most_confused_with_id": 3,
+      "most_confused_with_name": "In-between Smooth",
+      "most_confused_count": 32
+    },
+    {
+      "class_id": 3,
+      "name": "In-between Round Smooth Galaxies",
+      "short_name": "In-between Smooth",
+      "support": 304,
+      "precision": 0.6175,
+      "recall": 0.5099,
+      "f1": 0.5586,
+      "most_confused_with_id": 2,
+      "most_confused_with_name": "Round Smooth",
+      "most_confused_count": 105
+    },
+    {
+      "class_id": 4,
+      "name": "Cigar Shaped Smooth Galaxies",
+      "short_name": "Cigar Smooth",
+      "support": 50,
+      "precision": 0.5789,
+      "recall": 0.22,
+      "f1": 0.3188,
+      "most_confused_with_id": 9,
+      "most_confused_with_name": "Edge-on (Bulge)",
+      "most_confused_count": 24
+    },
+    {
+      "class_id": 5,
+      "name": "Barred Spiral Galaxies",
+      "short_name": "Barred Spiral",
+      "support": 307,
+      "precision": 0.5746,
+      "recall": 0.4267,
+      "f1": 0.4897,
+      "most_confused_with_id": 7,
+      "most_confused_with_name": "Loose Spiral",
+      "most_confused_count": 44
+    },
+    {
+      "class_id": 6,
+      "name": "Unbarred Tight Spiral Galaxies",
+      "short_name": "Tight Spiral",
+      "support": 275,
+      "precision": 0.5565,
+      "recall": 0.4836,
+      "f1": 0.5175,
+      "most_confused_with_id": 5,
+      "most_confused_with_name": "Barred Spiral",
+      "most_confused_count": 45
+    },
+    {
+      "class_id": 7,
+      "name": "Unbarred Loose Spiral Galaxies",
+      "short_name": "Loose Spiral",
+      "support": 394,
+      "precision": 0.5289,
+      "recall": 0.4416,
+      "f1": 0.4813,
+      "most_confused_with_id": 6,
+      "most_confused_with_name": "Tight Spiral",
+      "most_confused_count": 45
+    },
+    {
+      "class_id": 8,
+      "name": "Edge-on Galaxies without Bulge",
+      "short_name": "Edge-on (No Bulge)",
+      "support": 213,
+      "precision": 0.722,
+      "recall": 0.6948,
+      "f1": 0.7081,
+      "most_confused_with_id": 9,
+      "most_confused_with_name": "Edge-on (Bulge)",
+      "most_confused_count": 53
+    },
+    {
+      "class_id": 9,
+      "name": "Edge-on Galaxies with Bulge",
+      "short_name": "Edge-on (Bulge)",
+      "support": 281,
+      "precision": 0.5635,
+      "recall": 0.8683,
+      "f1": 0.6835,
+      "most_confused_with_id": 1,
+      "most_confused_with_name": "Merging",
+      "most_confused_count": 13
+    }
+  ],
+  "hardest_classes": [
+    {
+      "class_id": 4,
+      "name": "Cigar Shaped Smooth Galaxies",
+      "short_name": "Cigar Smooth",
+      "support": 50,
+      "precision": 0.5789,
+      "recall": 0.22,
+      "f1": 0.3188,
+      "most_confused_with_id": 9,
+      "most_confused_with_name": "Edge-on (Bulge)",
+      "most_confused_count": 24
+    },
+    {
+      "class_id": 0,
+      "name": "Disturbed Galaxies",
+      "short_name": "Disturbed",
+      "support": 162,
+      "precision": 0.4819,
+      "recall": 0.2469,
+      "f1": 0.3265,
+      "most_confused_with_id": 7,
+      "most_confused_with_name": "Loose Spiral",
+      "most_confused_count": 37
+    },
+    {
+      "class_id": 1,
+      "name": "Merging Galaxies",
+      "short_name": "Merging",
+      "support": 278,
+      "precision": 0.4097,
+      "recall": 0.4245,
+      "f1": 0.417,
+      "most_confused_with_id": 9,
+      "most_confused_with_name": "Edge-on (Bulge)",
+      "most_confused_count": 50
+    },
+    {
+      "class_id": 7,
+      "name": "Unbarred Loose Spiral Galaxies",
+      "short_name": "Loose Spiral",
+      "support": 394,
+      "precision": 0.5289,
+      "recall": 0.4416,
+      "f1": 0.4813,
+      "most_confused_with_id": 6,
+      "most_confused_with_name": "Tight Spiral",
+      "most_confused_count": 45
+    }
+  ],
+  "top_confusion_pairs": [
+    {
+      "true_id": 3,
+      "true_name": "In-between Smooth",
+      "pred_id": 2,
+      "pred_name": "Round Smooth",
+      "count": 105,
+      "rate_of_true_pct": 34.5
+    },
+    {
+      "true_id": 8,
+      "true_name": "Edge-on (No Bulge)",
+      "pred_id": 9,
+      "pred_name": "Edge-on (Bulge)",
+      "count": 53,
+      "rate_of_true_pct": 24.9
+    },
+    {
+      "true_id": 1,
+      "true_name": "Merging",
+      "pred_id": 9,
+      "pred_name": "Edge-on (Bulge)",
+      "count": 50,
+      "rate_of_true_pct": 18.0
+    },
+    {
+      "true_id": 1,
+      "true_name": "Merging",
+      "pred_id": 2,
+      "pred_name": "Round Smooth",
+      "count": 49,
+      "rate_of_true_pct": 17.6
+    },
+    {
+      "true_id": 6,
+      "true_name": "Tight Spiral",
+      "pred_id": 5,
+      "pred_name": "Barred Spiral",
+      "count": 45,
+      "rate_of_true_pct": 16.4
+    },
+    {
+      "true_id": 7,
+      "true_name": "Loose Spiral",
+      "pred_id": 6,
+      "pred_name": "Tight Spiral",
+      "count": 45,
+      "rate_of_true_pct": 11.4
+    },
+    {
+      "true_id": 5,
+      "true_name": "Barred Spiral",
+      "pred_id": 7,
+      "pred_name": "Loose Spiral",
+      "count": 44,
+      "rate_of_true_pct": 14.3
+    },
+    {
+      "true_id": 6,
+      "true_name": "Tight Spiral",
+      "pred_id": 7,
+      "pred_name": "Loose Spiral",
+      "count": 41,
+      "rate_of_true_pct": 14.9
+    },
+    {
+      "true_id": 0,
+      "true_name": "Disturbed",
+      "pred_id": 7,
+      "pred_name": "Loose Spiral",
+      "count": 37,
+      "rate_of_true_pct": 22.8
+    },
+    {
+      "true_id": 7,
+      "true_name": "Loose Spiral",
+      "pred_id": 1,
+      "pred_name": "Merging",
+      "count": 37,
+      "rate_of_true_pct": 9.4
+    }
+  ],
+  "confusion_matrix": [
+    [
+      40,
+      14,
+      32,
+      16,
+      0,
+      3,
+      3,
+      37,
+      5,
+      12
+    ],
+    [
+      2,
+      118,
+      49,
+      10,
+      0,
+      13,
+      9,
+      11,
+      16,
+      50
+    ],
+    [
+      3,
+      19,
+      314,
+      32,
+      0,
+      2,
+      14,
+      10,
+      0,
+      3
+    ],
+    [
+      0,
+      20,
+      105,
+      155,
+      2,
+      0,
+      0,
+      5,
+      0,
+      17
+    ],
+    [
+      1,
+      5,
+      1,
+      5,
+      11,
+      0,
+      1,
+      1,
+      1,
+      24
+    ],
+    [
+      8,
+      36,
+      22,
+      10,
+      1,
+      131,
+      33,
+      44,
+      6,
+      16
+    ],
+    [
+      3,
+      23,
+      20,
+      2,
+      1,
+      45,
+      133,
+      41,
+      3,
+      4
+    ],
+    [
+      21,
+      37,
+      37,
+      18,
+      4,
+      34,
+      45,
+      174,
+      14,
+      10
+    ],
+    [
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      148,
+      53
+    ],
+    [
+      2,
+      13,
+      6,
+      3,
+      0,
+      0,
+      0,
+      1,
+      12,
+      244
+    ]
+  ]
+}

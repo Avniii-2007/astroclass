@@ -1,0 +1,1 @@
+"""AstroClass Streamlit application package."""

@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Large dataset files & cached arrays
+data/*.h5
+data/*.h5.part
+data/*.npy
+dataset/*.h5
+dataset/*.npy
+
+# Large model checkpoints
+models/*.pt
+models/*.pth
+saved_models/*.pt
+saved_models/*.pth
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+*.log
